@@ -146,7 +146,6 @@ const Mat8 = () => {
                             <span>{link}</span>
                             <FaExternalLinkAlt className="w-2.5 h-2.5 flex-shrink-0" />
                           </a>
-                          .
                         </>
                       )}
                     </div>
