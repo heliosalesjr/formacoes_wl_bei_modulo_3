@@ -50,7 +50,7 @@ const PageApresentacao2 = () => {
             Identificar e aplicar <strong>diferentes métodos e tipos de avaliação</strong> (diagnóstica, formativa e somativa) no contexto da educação financeira.
           </p>
           <p className="text-slate-700 dark:text-slate-200 text-lg leading-relaxed">
-            Utilizar <strong>registros e ferramentas digitais</strong>, como o Padlet, para um <strong>monitoramento e avaliação</strong> eficazes dos projetos.
+            Utilizar <strong>instrumentos de registro</strong>, como o <strong>Diário de Bordo</strong>, e <strong>ferramentas digitais</strong>, como o Padlet, para um <strong>monitoramento e avaliação</strong> eficazes dos projetos.
           </p>
           <p className="text-slate-700 dark:text-slate-200 text-lg leading-relaxed">
             Elaborar e aplicar <strong>rubricas de avaliação</strong> para promover <strong>clareza e autonomia no processo avaliativo</strong>.
