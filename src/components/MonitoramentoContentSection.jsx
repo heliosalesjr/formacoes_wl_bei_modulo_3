@@ -2,8 +2,8 @@ import { Button } from "@/components/ui/button"
 import FadeInWhenVisible from "./FadeInWhenVisible"
 import Link from "next/link"
 import MoniMoni from "@/components/content/MoniMoni"
-import MoniDef from "@/components/content/MoniDef"
-import MoniPPDA from "@/components/content/MoniPPDA"
+import MoniAspectos from "@/components/content/MoniAspectos"
+import MoniFerramentas from "@/components/content/MoniFerramentas"
 
 export default function MonitoramentoContentSection() {
   return (
@@ -14,9 +14,9 @@ export default function MonitoramentoContentSection() {
               <FadeInWhenVisible>
                   <MoniMoni />
               </FadeInWhenVisible>
-                  <MoniDef />
+                  <MoniAspectos />
               <FadeInWhenVisible>
-                <MoniPPDA />
+                <MoniFerramentas />
               </FadeInWhenVisible>
 
           <div className="flex justify-center mt-8">

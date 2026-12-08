@@ -17,7 +17,7 @@ const navigation = {
     components: [
       { id: 'o-que-e', title: 'O que é o Monitoramento Pedagógico?' },
       { id: 'aspectos', title: 'O Monitoramento' },
-      { id: 'monitoramento-ppda', title: 'Monitoramento do Projeto' },
+      { id: 'ferramentas', title: 'Ferramentas para o Monitoramento' },
     ]
   },
   'Métodos Avaliativos': {
