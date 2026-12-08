@@ -50,7 +50,7 @@ const aspectos = [
     rotulo: 'text-purple-600 dark:text-purple-400',
     paragrafos: [
       'O Diário de Bordo é uma ferramenta poderosa para o monitoramento contínuo. Ele serve como um registro detalhado do processo, permitindo que o educador (e os próprios estudantes) documentem o desenvolvimento do projeto.',
-      'O Diário de Bordo é "recomendado para registrar atividades, progressos, ideias e desafios enfrentados durante o projeto". Ele facilita a organização e o acompanhamento das tarefas, documentando "o desenvolvimento de projetos, incluindo datas, locais, descobertas e resultados".',
+      'O Diário de Bordo é recomendado para registrar atividades, progressos, ideias e desafios enfrentados durante o projeto. Ele facilita a organização e o acompanhamento das tarefas, documentando o desenvolvimento de projetos, incluindo datas, locais, descobertas e resultados.',
       'Ao registrar o processo, é possível diagnosticar possíveis falhas no percurso para saná-las, ou até mesmo identificar avanços que podem ser feitos antes do prazo estabelecido no cronograma.',
     ],
   },

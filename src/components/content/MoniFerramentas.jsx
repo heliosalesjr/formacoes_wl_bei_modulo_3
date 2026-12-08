@@ -51,7 +51,7 @@ const MoniFerramentas = () => {
           </div>
 
           <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed">
-            Além do <strong>Diário de Bordo</strong>, o <strong>Padlet</strong> surge como uma ferramenta digital extremamente útil para o monitoramento colaborativo. O Padlet "funciona como um organizador virtual de tarefas. <strong>Ele permite criar e gerenciar murais em diversos formatos, promovendo a curiosidade, a criação e a comunicação entre os estudantes</strong>."
+            Além do <strong>Diário de Bordo</strong>, o <strong>Padlet</strong> surge como uma ferramenta digital extremamente útil para o monitoramento colaborativo. O Padlet funciona como um organizador virtual de tarefas. <strong>Ele permite criar e gerenciar murais em diversos formatos, promovendo a curiosidade, a criação e a comunicação entre os estudantes</strong>.
           </p>
 
           <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed">

@@ -119,7 +119,7 @@ const MetAvaIntro = () => {
               A Avaliação como Prática de Investigação
             </h3>
             <p className="text-slate-700 dark:text-slate-200 leading-relaxed">
-              A avaliação, nesse sentido, torna-se uma <span className="font-semibold">"prática de investigação"</span>. Ela busca interrogar a relação ensino-aprendizagem, identificar os conhecimentos construídos e as dificuldades de forma dialógica, ou seja, através do <span className="font-semibold">diálogo e da interação</span>.
+              A avaliação, nesse sentido, torna-se uma <span className="font-semibold">prática de investigação</span>. Ela busca interrogar a relação ensino-aprendizagem, identificar os conhecimentos construídos e as dificuldades de forma dialógica, ou seja, através do <span className="font-semibold">diálogo e da interação</span>.
             </p>
           </div>
         </div>

@@ -2,6 +2,7 @@
 import { useEffect, useRef } from 'react';
 import { useSidebar } from '@/contexts/SidebarContext';
 import React from 'react'
+import Link from 'next/link'
 import { FaSearch, FaChartLine, FaFlagCheckered, FaUsers, FaBook, FaEye } from 'react-icons/fa';
 
 const MetAvaTipos = () => {
@@ -83,7 +84,7 @@ const MetAvaTipos = () => {
           <div className="bg-white dark:bg-slate-900 rounded-lg p-6 shadow-md">
             <h3 className="text-lg font-bold text-blue-700 dark:text-blue-400 mb-4">Conexão com o Programa</h3>
             <p className="text-slate-700 dark:text-slate-200 text-sm mb-4">
-              "Diagnóstico do perfil da turma e de seus conhecimentos prévios" no Módulo 1. Ele sugere diversas estratégias, como:
+              O Módulo 1 traz o "Diagnóstico do perfil da turma e de seus conhecimentos prévios", que sugere estratégias como:
             </p>
 
             <div className="grid gap-4 md:grid-cols-2">
@@ -109,7 +110,7 @@ const MetAvaTipos = () => {
                   <li>• "Atividades dos capítulos 1, 2 e 3 do Livro do Estudante"</li>
                   <li>• "Sondagem por meio do Google Formulários"</li>
                   <li>• "Quiz sobre conteúdo de matemática do ano anterior"</li>
-                  <li>• "Provinhas (importante deixar claro aos estudantes que não vale nota)"</li>
+                  <li>• Avaliações rápidas, sem nota (deixar isso claro aos estudantes)</li>
                 </ul>
               </div>
             </div>
@@ -136,7 +137,7 @@ const MetAvaTipos = () => {
             <div className="bg-white dark:bg-slate-900 rounded-lg p-6 shadow-md">
               <h3 className="text-lg font-bold text-green-700 dark:text-green-400 mb-3">Propósito</h3>
               <p className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed mb-4">
-                A avaliação formativa ocorre <strong>durante o processo</strong> de ensino-aprendizagem. Seu objetivo é <strong>monitorar continuamente</strong> o progresso dos estudantes, fornecer <strong>feedback imediato e construtivo</strong>, e permitir que o professor ajuste suas estratégias pedagógicas em tempo real. É um processo de <strong>"avaliação para a aprendizagem"</strong>.
+                A avaliação formativa ocorre <strong>durante o processo</strong> de ensino-aprendizagem. Seu objetivo é <strong>monitorar continuamente</strong> o progresso dos estudantes, fornecer <strong>feedback imediato e construtivo</strong>, e permitir que o professor ajuste suas estratégias pedagógicas em tempo real. É um processo de <strong>avaliação para a aprendizagem</strong>.
               </p>
               <div className="flex items-center gap-2 text-green-600">
                 <FaEye className="text-sm" />
@@ -160,7 +161,7 @@ const MetAvaTipos = () => {
           <div className="bg-white dark:bg-slate-900 rounded-lg p-6 shadow-md">
             <h3 className="text-lg font-bold text-green-700 dark:text-green-400 mb-3">Conexão com o Programa</h3>
             <p className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed">
-              Este tipo de avaliação está intrinsecamente ligado ao conceito de <strong>"monitoramento"</strong> que discutimos na seção 3.1. As "verificações e métodos avaliativos" para acompanhar o avanço dos projetos são exemplos de avaliação formativa. O uso do <strong>"Diário de Bordo"</strong> e do <strong>"Padlet"</strong> para registrar o processo e as discussões em sala de aula são ferramentas formativas essenciais.
+              Este tipo de avaliação está intrinsecamente ligado ao conceito de <strong>monitoramento</strong> que discutimos na página <Link href="/monitoramento" className="font-semibold text-green-700 dark:text-green-400 underline decoration-green-400/50 decoration-2 underline-offset-2 hover:decoration-green-500 transition-colors">Monitoramento</Link>. As verificações e métodos avaliativos para acompanhar o avanço dos projetos são exemplos de avaliação formativa. O uso do <strong>Diário de Bordo</strong> e do <strong>Padlet</strong> para registrar o processo e as discussões em sala de aula são ferramentas formativas essenciais.
             </p>
           </div>
         </div>
@@ -185,7 +186,7 @@ const MetAvaTipos = () => {
             <div className="bg-white dark:bg-slate-900 rounded-lg p-6 shadow-md">
               <h3 className="text-lg font-bold bg-gradient-to-r from-blue-700 to-green-700 bg-clip-text text-transparent mb-3">Propósito</h3>
               <p className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed mb-4">
-                A avaliação somativa é realizada ao <strong>final de uma unidade</strong> de ensino, de um módulo ou de um projeto completo. Seu objetivo é <strong>verificar o nível de aprendizagem alcançado</strong> pelos estudantes em relação aos objetivos propostos. É uma <strong>"avaliação da aprendizagem"</strong>.
+                A avaliação somativa é realizada ao <strong>final de uma unidade</strong> de ensino, de um módulo ou de um projeto completo. Seu objetivo é <strong>verificar o nível de aprendizagem alcançado</strong> pelos estudantes em relação aos objetivos propostos. É uma <strong>avaliação da aprendizagem</strong>.
               </p>
               <div className="flex items-center gap-2 text-blue-600">
                 <FaEye className="text-sm" />

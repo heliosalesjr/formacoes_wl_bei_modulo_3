@@ -44,7 +44,7 @@ const MetAvErro = () => {
           
           
           <p className="text-slate-700 dark:text-slate-200 text-lg leading-relaxed">
-            Com essa leitura, o professor <strong>usa o erro como pista para ajustar a mediação</strong>, oferece do <strong>devolutivas mais direcionadas e construtivas</strong>. Assim, o erro se torna <strong>oportunidade de revisão e reconstrução do conhecimento</strong>, especialmente na <strong>educação financeira</strong>, em que aprender também significa <strong>experimentar, testar hipóteses e refletir sobre as próprias escolhas</strong>.
+            Com essa leitura, o professor <strong>usa o erro como pista para ajustar a mediação</strong>, oferece <strong>devolutivas mais direcionadas e construtivas</strong>. Assim, o erro se torna <strong>oportunidade de revisão e reconstrução do conhecimento</strong>, especialmente na <strong>educação financeira</strong>, em que aprender também significa <strong>experimentar, testar hipóteses e refletir sobre as próprias escolhas</strong>.
           </p>
           
         </div>
