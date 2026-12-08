@@ -104,7 +104,7 @@ export default function HeroBento({
             <div className="absolute inset-[10%]">
               <Image
                 src="/ald.png"
-                alt=""
+                alt="Logotipo da coleção Aprendendo a Lidar com Dinheiro"
                 fill
                 className="object-cover mix-blend-screen"
               />
