@@ -124,7 +124,7 @@ const MoniAspectos = () => {
                 <div className="relative h-full min-h-[280px] overflow-hidden rounded-2xl shadow-lg transition-shadow duration-500 group-hover:shadow-2xl">
                   <Image
                     src={aspecto.imagem}
-                    alt={aspecto.titulo}
+                    alt=""
                     fill
                     sizes="(max-width: 768px) 100vw, 40vw"
                     className="object-cover transition-transform duration-700 group-hover:scale-110"

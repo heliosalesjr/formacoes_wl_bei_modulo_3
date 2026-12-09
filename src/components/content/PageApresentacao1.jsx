@@ -8,7 +8,20 @@ import { Autoplay } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/autoplay';
 
-const images = ['em.png', 'ef1.png', 'ef2.png'];
+const images = [
+  {
+    src: 'em.png',
+    alt: 'Capas dos livros do estudante Aprendendo a Lidar com Dinheiro: Educação Financeira, Empreendedorismo e Economia.',
+  },
+  {
+    src: 'ef1.png',
+    alt: 'Capas dos livros do estudante Educação Financeira, volumes 1 a 5, do Ensino Fundamental anos iniciais.',
+  },
+  {
+    src: 'ef2.png',
+    alt: 'Capas dos livros do estudante Aprendendo a Lidar com Dinheiro, volumes 6 a 9.',
+  },
+];
 
 const PageApresentacao1 = () => {
   const ref = useRef();
@@ -55,8 +68,8 @@ const PageApresentacao1 = () => {
               <SwiperSlide key={idx}>
                 <div className="relative w-full" style={{ aspectRatio: '1920/615' }}>
                   <Image
-                    src={`/${img}`}
-                    alt={`Slide ${idx + 1}`}
+                    src={`/${img.src}`}
+                    alt={img.alt}
                     fill
                     sizes="(max-width: 768px) 100vw, 960px"
                     className="object-cover object-center"
@@ -79,7 +92,7 @@ const PageApresentacao1 = () => {
           <iframe
             className="absolute top-0 left-0 w-full h-full"
             src="https://www.youtube.com/embed/42BVLPl0xw8"
-            title="Resumo Módulo 1"
+            title="Vídeo de apresentação do Módulo 3"
             allowFullScreen
           />
         </div>

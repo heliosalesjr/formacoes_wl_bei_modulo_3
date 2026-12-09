@@ -129,7 +129,7 @@ export default function HeroBento({
             <div className="relative w-3/5 h-3/5 transition-transform duration-500 group-hover:scale-110">
               <Image
                 src="/trio.png"
-                alt="Trio"
+                alt="Logotipo alternativo da BEĨ Educação"
                 fill
                 className="object-contain"
               />
