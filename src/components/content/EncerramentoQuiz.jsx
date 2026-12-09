@@ -18,15 +18,15 @@ const perguntas = [
     opcoes: [
       "A) Acompanhamento contínuo das etapas do projeto, com registros e devolutivas ao longo do processo.",
       "B) Observação apenas no momento das apresentações finais.",
-      "C) Uso de instrumentos avaliativos em momentos específicos para verificar avanços.",
-      "D) Reuniões periódicas para discutir ajustes nas atividades planejadas.",
+      "C) Aplicação de instrumentos avaliativos apenas em momentos pontuais, para verificar se a turma avançou.",
+      "D) Reuniões periódicas da equipe docente para ajustar o planejamento, sem acompanhar o percurso de cada estudante.",
     ],
     correta: 0,
     feedbacks: [
       "Perfeito! O monitoramento pedagógico na ABP é exatamente isso: um acompanhamento contínuo que permite ajustes e melhorias durante todo o processo.",
       "Incorreto. O monitoramento não se limita apenas às apresentações finais, mas acompanha todo o processo de desenvolvimento do projeto.",
-      "Não está completo. O monitoramento vai além de momentos específicos, sendo um processo contínuo de acompanhamento.",
-      "Embora as reuniões sejam importantes, o monitoramento pedagógico é mais amplo, incluindo registros e devolutivas constantes.",
+      "Não está completo. Instrumentos aplicados em momentos pontuais fazem parte da avaliação, mas o monitoramento é contínuo e acompanha todo o percurso.",
+      "Não está completo. As reuniões ajudam a ajustar o planejamento, mas sem registros e devolutivas sobre o percurso de cada estudante não há monitoramento pedagógico.",
     ],
   },
   {
@@ -167,19 +167,19 @@ const perguntas = [
   },
   {
     id: 10,
-    enunciado: "Quais são os três elementos básicos de uma rubrica eficaz?",
+    enunciado: "Quais são os quatro elementos básicos de uma rubrica eficaz?",
     opcoes: [
-      "A) Parâmetros de avaliação, pontuação e justificativa.",
-      "B) Critérios objetivos, indicadores de qualidade e exemplos práticos.",
-      "C) Tarefa bem descrita, critérios claros e níveis de desempenho definidos.",
-      "D) Descrição da atividade, indicadores e escala de pontuação.",
+      "A) Parâmetros de avaliação, pontuação, justificativa e nota final.",
+      "B) Critérios objetivos, indicadores de qualidade, exemplos práticos e peso de cada item.",
+      "C) Descrição detalhada da tarefa, aspectos que serão avaliados, escala de níveis de desempenho e descrição de cada nível.",
+      "D) Descrição da atividade, indicadores, escala de pontuação e média da turma.",
     ],
     correta: 2,
     feedbacks: [
-      "Não está completo. Faltam elementos fundamentais como a descrição da tarefa e níveis de desempenho.",
-      "Esses elementos são importantes, mas não constituem os três elementos básicos fundamentais de uma rubrica.",
-      "Perfeito! Uma rubrica eficaz deve ter: tarefa bem descrita, critérios claros e níveis de desempenho bem definidos.",
-      "Embora sejam elementos relevantes, não representam os três elementos básicos essenciais de uma rubrica.",
+      "Não é a resposta correta. A rubrica não se organiza em torno de pontuação e nota final: ela descreve a tarefa, os aspectos avaliados e o que caracteriza cada nível de desempenho.",
+      "Não está completo. Esses itens podem apoiar a rubrica, mas faltam a descrição detalhada da tarefa e a escala com a descrição de cada nível de desempenho.",
+      "Perfeito! São esses os quatro elementos: a descrição detalhada da tarefa, os aspectos que serão avaliados, a escala de níveis de desempenho e a descrição do que o estudante precisa demonstrar em cada nível.",
+      "Não está completo. A rubrica descreve níveis de desempenho em cada aspecto, e não uma escala de pontuação — e a média da turma não faz parte dela.",
     ],
   },
 ];

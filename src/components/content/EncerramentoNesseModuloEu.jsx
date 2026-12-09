@@ -4,7 +4,7 @@ import { useSidebar } from '@/contexts/SidebarContext';
 import confetti from 'canvas-confetti'
 
 const checklistItems = [
-  'Aprendi a monitorar o desenvolvimento dos alunos usando o Plano de Ação e Diário de Bordo.',
+  'Aprendi a monitorar o desenvolvimento dos estudantes usando o Diário de Bordo e o Padlet.',
   'Compreendi a diferença entre avaliação diagnóstica, formativa e somativa e quando aplicar cada uma delas.',
   'Entendi que o erro faz parte do aprendizado e como usar feedback, rubricas e registros para apoiar o avanço dos estudantes.'
 ]
@@ -53,7 +53,7 @@ const EncerramentoNesseModuloEu = () => {
   return (
     <div ref={ref} id="what" className="scroll-mt-20 bg-white dark:bg-slate-900 rounded-2xl shadow-2xl p-8 md:p-12 max-w-3xl mx-auto space-y-6">
       <h2 className="text-xl md:text-2xl font-bold text-slate-800 dark:text-white mb-4">
-        NESSE MÓDULO EU:
+        NESTE MÓDULO EU:
       </h2>
       <ul className="space-y-4">
         {checklistItems.map((item, index) => (

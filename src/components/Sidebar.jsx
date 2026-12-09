@@ -43,7 +43,7 @@ const navigation = {
     components: [
       { id: 'encerramento-intro', title: 'Encerrando o Módulo 3' },
       { id: 'encerramento-quiz', title: 'Quiz: Monitoramento Pedagógico na ABP' },
-      { id: 'what', title: 'Nesse Módulo Eu...' },
+      { id: 'what', title: 'Neste Módulo Eu...' },
     ]
   },
 };
