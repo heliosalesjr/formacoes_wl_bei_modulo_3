@@ -71,7 +71,7 @@ const AvaRubrica = () => {
             <div className="w-2 h-2 bg-green-500 rounded-full mt-3 flex-shrink-0"></div>
             <div>
               <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed">
-                <span className="font-semibold text-slate-800 dark:text-slate-100">Aspectos que serão avaliados:</span> Quais são os elementos-chave da tarefa que serão observados e julgados. Para o exemplo do orçamento, poderiam ser: "Organização do plano", "Precisão dos cálculos", "Coerência das categorias de despesa", "Propostas de economia".
+                <span className="font-semibold text-slate-800 dark:text-slate-100">Aspectos que serão avaliados:</span> Quais são os elementos-chave da tarefa que serão observados e julgados. Para o exemplo do orçamento, poderiam ser: "Organização do plano", "Precisão dos cálculos", "Propostas de economia".
               </p>
             </div>
           </div>
@@ -80,7 +80,7 @@ const AvaRubrica = () => {
             <div className="w-2 h-2 bg-blue-500 rounded-full mt-3 flex-shrink-0"></div>
             <div>
               <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed">
-                <span className="font-semibold text-slate-800 dark:text-slate-100">Escalas de diferentes níveis de desempenho:</span> Descrevem os diferentes níveis de qualidade ou proficiência que um estudante pode demonstrar em cada aspecto avaliado. Geralmente, são escalas com 4 níveis (ex: "Iniciante", "Em Desenvolvimento", "Proficiente", "Avançado").
+                <span className="font-semibold text-slate-800 dark:text-slate-100">Escalas de diferentes níveis de desempenho:</span> Descrevem os diferentes níveis de qualidade ou proficiência que um estudante pode demonstrar em cada aspecto avaliado. Geralmente, são escalas com 4 níveis (ex: "Iniciante", "Em desenvolvimento", "Proficiente", "Avançado").
               </p>
             </div>
           </div>
@@ -158,7 +158,7 @@ const AvaRubrica = () => {
       {/* Nota explicativa */}
       <div className="bg-gradient-to-r from-blue-50 to-green-50 dark:from-slate-800 dark:to-slate-800 p-6 rounded-xl border border-blue-100 dark:border-slate-700">
         <p className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed italic">
-          <span className="font-semibold text-slate-800 dark:text-slate-100">Nota:</span> Esta rubrica fornece critérios claros e objetivos para avaliar o desempenho dos estudantes em cada aspecto, facilitando tanto a avaliação do professor quanto a autoavaliação dos alunos.
+          <span className="font-semibold text-slate-800 dark:text-slate-100">Nota:</span> Esta rubrica fornece critérios claros e objetivos para avaliar o desempenho dos estudantes em cada aspecto, facilitando a avaliação do professor. Nos anos em que os estudantes já preenchem a rubrica, ela apoia também a autoavaliação; nas turmas mais novas, em que essa habilidade ainda está em desenvolvimento, o preenchimento fica a cargo do professor — como detalhado mais adiante nesta página.
         </p>
       </div>
 
