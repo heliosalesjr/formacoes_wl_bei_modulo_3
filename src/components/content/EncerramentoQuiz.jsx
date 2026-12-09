@@ -19,7 +19,7 @@ const perguntas = [
       "A) Acompanhamento contínuo das etapas do projeto, com registros e devolutivas ao longo do processo.",
       "B) Observação apenas no momento das apresentações finais.",
       "C) Aplicação de instrumentos avaliativos apenas em momentos pontuais, para verificar se a turma avançou.",
-      "D) Reuniões periódicas da equipe docente para ajustar o planejamento, sem acompanhar o percurso de cada estudante.",
+      "D) Reuniões periódicas da equipe de educadores para ajustar o planejamento, sem acompanhar o percurso de cada estudante.",
     ],
     correta: 0,
     feedbacks: [
@@ -51,7 +51,7 @@ const perguntas = [
     enunciado: "Complete a frase: O registro pedagógico é um instrumento que serve principalmente para ______.",
     opcoes: [
       "A) Guardar anotações de aulas passadas.",
-      "B) Acompanhar o processo de aprendizagem e orientar intervenções do professor.",
+      "B) Acompanhar o processo de aprendizagem e orientar intervenções do educador.",
       "C) Calcular médias e notas finais.",
       "D) Controlar a frequência dos estudantes.",
     ],
@@ -65,17 +65,17 @@ const perguntas = [
   },
   {
     id: 4,
-    enunciado: "Um grupo de alunos está usando o Diário de Bordo para registrar o que foi feito em cada etapa, dificuldades encontradas e soluções criadas. Qual é o principal benefício desse uso?",
+    enunciado: "Um grupo de estudantes está usando o Diário de Bordo para registrar o que foi feito em cada etapa, dificuldades encontradas e soluções criadas. Qual é o principal benefício desse uso?",
     opcoes: [
       "A) Facilita a organização e permite acompanhar a evolução do projeto.",
-      "B) Funciona como registro pessoal de experiências do professor.",
+      "B) Funciona como registro pessoal de experiências do educador.",
       "C) Guarda apenas dados numéricos de desempenho.",
       "D) Serve para substituir relatórios de avaliação.",
     ],
     correta: 0,
     feedbacks: [
       "Perfeito! O Diário de Bordo é uma ferramenta de organização que permite documentar e acompanhar todo o desenvolvimento do projeto.",
-      "Incorreto. O Diário de Bordo é uma ferramenta dos alunos, não do professor.",
+      "Incorreto. O Diário de Bordo é uma ferramenta dos estudantes, não do educador.",
       "Não é correto. O Diário de Bordo registra informações qualitativas, não apenas dados numéricos.",
       "Não substitui relatórios, mas complementa o processo de avaliação e monitoramento.",
     ],
@@ -108,7 +108,7 @@ const perguntas = [
     ],
     correta: 2,
     feedbacks: [
-      "A avaliação diagnóstica acontece antes do processo, para conhecer o estado inicial dos alunos.",
+      "A avaliação diagnóstica acontece antes do processo, para conhecer o estado inicial dos estudantes.",
       "A avaliação somativa ocorre ao final do processo, para verificar os resultados alcançados.",
       "Exato! A avaliação formativa acontece durante o processo e tem como objetivo melhorar e ajustar as estratégias de ensino.",
       "Não existe um tipo de avaliação chamado 'analítica' na classificação pedagógica tradicional.",
@@ -116,7 +116,7 @@ const perguntas = [
   },
   {
     id: 7,
-    enunciado: "Se o objetivo é conhecer o que os alunos já sabem e quais são seus interesses antes de iniciar o projeto, deve-se aplicar:",
+    enunciado: "Se o objetivo é conhecer o que os estudantes já sabem e quais são seus interesses antes de iniciar o projeto, deve-se aplicar:",
     opcoes: [
       "A) Avaliação somativa.",
       "B) Avaliação diagnóstica.",
@@ -126,8 +126,8 @@ const perguntas = [
     correta: 1,
     feedbacks: [
       "A avaliação somativa é aplicada ao final do processo para verificar os resultados obtidos.",
-      "Correto! A avaliação diagnóstica é feita no início para conhecer os conhecimentos prévios e interesses dos alunos.",
-      "A autoavaliação é quando os próprios alunos avaliam seu desempenho, não é específica para o início do projeto.",
+      "Correto! A avaliação diagnóstica é feita no início para conhecer os conhecimentos prévios e interesses dos estudantes.",
+      "A autoavaliação é quando os próprios estudantes avaliam seu desempenho, não é específica para o início do projeto.",
       "A avaliação formativa ocorre durante o processo, não antes dele começar.",
     ],
   },
@@ -154,12 +154,12 @@ const perguntas = [
     opcoes: [
       "A) Permite compreender como o estudante conecta novos conhecimentos aos já existentes.",
       "B) Serve para descontar pontos de forma justa.",
-      "C) Prova que o aluno não estudou o suficiente.",
+      "C) Prova que o estudante não estudou o suficiente.",
       "D) Garante a padronização das notas.",
     ],
     correta: 0,
     feedbacks: [
-      "Excelente! Analisar erros ajuda a compreender o processo de aprendizagem e como os alunos constroem conhecimento.",
+      "Excelente! Analisar erros ajuda a compreender o processo de aprendizagem e como os estudantes constroem conhecimento.",
       "Incorreto. Analisar erros não tem como objetivo punir, mas compreender e melhorar a aprendizagem.",
       "Essa é uma visão equivocada. Os erros fazem parte natural do processo de aprendizagem.",
       "A análise de erros não visa padronização, mas compreensão individual do processo de aprendizagem.",

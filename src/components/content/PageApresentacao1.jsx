@@ -39,7 +39,7 @@ const PageApresentacao1 = () => {
         </p>
 
         <p className="text-slate-700 dark:text-slate-200 text-lg leading-relaxed">
-          <strong>Neste módulo</strong>, o foco recai sobre a <strong>avaliação da aprendizagem como parte essencial do processo educativo</strong>. Serão exploradas estratégias que permitam acompanhar o progresso dos alunos, identificar avanços e desafios, e utilizar os resultados da avaliação para reorientar as práticas pedagógicas. <strong>A proposta é compreender a avaliação não apenas como um instrumento de mensuração</strong>, mas como uma ferramenta de transformação, capaz de promover reflexões, engajamento e o <strong>desenvolvimento integral dos estudantes no contexto da Educação Financeira</strong>.
+          <strong>Neste módulo</strong>, o foco recai sobre a <strong>avaliação da aprendizagem como parte essencial do processo educativo</strong>. Serão exploradas estratégias que permitam acompanhar o progresso dos estudantes, identificar avanços e desafios, e utilizar os resultados da avaliação para reorientar as práticas pedagógicas. <strong>A proposta é compreender a avaliação não apenas como um instrumento de mensuração</strong>, mas como uma ferramenta de transformação, capaz de promover reflexões, engajamento e o <strong>desenvolvimento integral dos estudantes no contexto da Educação Financeira</strong>.
         </p>
 
         {/* Carrossel — imagens 1920×615 (≈3:1), container segue a mesma proporção */}

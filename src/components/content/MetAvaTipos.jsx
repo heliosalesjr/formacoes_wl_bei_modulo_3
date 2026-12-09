@@ -75,7 +75,7 @@ const MetAvaTipos = () => {
             <div className="bg-white dark:bg-slate-900 rounded-lg p-6 shadow-md">
               <h3 className="text-lg font-bold text-blue-700 dark:text-blue-400 mb-3">Benefícios</h3>
               <p className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed">
-                Permite ao professor <strong>adaptar o conteúdo</strong> e as estratégias de ensino às <strong>necessidades reais da turma</strong>, garantindo que a educação financeira seja relevante e acessível a todos.
+                Permite ao educador <strong>adaptar o conteúdo</strong> e as estratégias de ensino às <strong>necessidades reais da turma</strong>, garantindo que a educação financeira seja relevante e acessível a todos.
               </p>
             </div>
           </div>
@@ -137,7 +137,7 @@ const MetAvaTipos = () => {
             <div className="bg-white dark:bg-slate-900 rounded-lg p-6 shadow-md">
               <h3 className="text-lg font-bold text-green-700 dark:text-green-400 mb-3">Propósito</h3>
               <p className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed mb-4">
-                A avaliação formativa ocorre <strong>durante o processo</strong> de ensino-aprendizagem. Seu objetivo é <strong>monitorar continuamente</strong> o progresso dos estudantes, fornecer <strong>feedback imediato e construtivo</strong>, e permitir que o professor ajuste suas estratégias pedagógicas em tempo real. É um processo de <strong>avaliação para a aprendizagem</strong>.
+                A avaliação formativa ocorre <strong>durante o processo</strong> de ensino-aprendizagem. Seu objetivo é <strong>monitorar continuamente</strong> o progresso dos estudantes, fornecer <strong>feedback imediato e construtivo</strong>, e permitir que o educador ajuste suas estratégias pedagógicas em tempo real. É um processo de <strong>avaliação para a aprendizagem</strong>.
               </p>
               <div className="flex items-center gap-2 text-green-600">
                 <FaEye className="text-sm" />
@@ -152,7 +152,7 @@ const MetAvaTipos = () => {
             <div className="bg-white dark:bg-slate-900 rounded-lg p-6 shadow-md">
               <h3 className="text-lg font-bold text-green-700 dark:text-green-400 mb-3">Benefícios</h3>
               <p className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed">
-                Ajuda os estudantes a identificar seus <strong>pontos fortes e áreas de melhoria</strong>, promovendo a <strong>autorregulação da aprendizagem</strong>. Para o professor, oferece dados para <strong>intervir prontamente</strong>, sanar dúvidas e aprofundar conhecimentos.
+                Ajuda os estudantes a identificar seus <strong>pontos fortes e áreas de melhoria</strong>, promovendo a <strong>autorregulação da aprendizagem</strong>. Para o educador, oferece dados para <strong>intervir prontamente</strong>, sanar dúvidas e aprofundar conhecimentos.
               </p>
             </div>
           </div>
@@ -210,7 +210,7 @@ const MetAvaTipos = () => {
           <div className="bg-white dark:bg-slate-900 rounded-lg p-6 shadow-md">
             <h3 className="text-lg font-bold bg-gradient-to-r from-blue-700 to-green-700 bg-clip-text text-transparent dark:bg-none dark:text-white mb-4">Conexão com o Programa</h3>
             <p className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed mb-4">
-              Embora a ABP valorize o processo, <strong>a avaliação somativa ainda tem seu lugar</strong>. No momento de planejar o ano, é importante o professor incluir a necessidade de um bom <strong>plano de avaliação</strong> que contém <strong>indicadores ou evidências de aprendizagem de acordo com cada objetivo elencado</strong>. Além disso, a <strong>Culminância</strong>, que veremos no Módulo 4, <strong>é um momento somativo</strong>, onde os estudantes apresentam o produto final de seu aprendizado em educação financeira.
+              Embora a ABP valorize o processo, <strong>a avaliação somativa ainda tem seu lugar</strong>. No momento de planejar o ano, é importante o educador incluir a necessidade de um bom <strong>plano de avaliação</strong> que contém <strong>indicadores ou evidências de aprendizagem de acordo com cada objetivo elencado</strong>. Além disso, a <strong>Culminância</strong>, que veremos no Módulo 4, <strong>é um momento somativo</strong>, onde os estudantes apresentam o produto final de seu aprendizado em educação financeira.
             </p>
             
           </div>

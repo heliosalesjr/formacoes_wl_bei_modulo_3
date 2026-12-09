@@ -55,7 +55,7 @@ const MoniFerramentas = () => {
           </p>
 
           <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed">
-            Ele pode ser usado para que os alunos compartilhem seus progressos, dúvidas, descobertas e produtos parciais, <strong>permitindo ao professor um acompanhamento visual e interativo</strong>.
+            Ele pode ser usado para que os estudantes compartilhem seus progressos, dúvidas, descobertas e produtos parciais, <strong>permitindo ao educador um acompanhamento visual e interativo</strong>.
           </p>
         </div>
       </div>

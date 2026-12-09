@@ -158,7 +158,7 @@ const AvaRubrica = () => {
       {/* Nota explicativa */}
       <div className="bg-gradient-to-r from-blue-50 to-green-50 dark:from-slate-800 dark:to-slate-800 p-6 rounded-xl border border-blue-100 dark:border-slate-700">
         <p className="text-slate-700 dark:text-slate-200 text-sm leading-relaxed italic">
-          <span className="font-semibold text-slate-800 dark:text-slate-100">Nota:</span> Esta rubrica fornece critérios claros e objetivos para avaliar o desempenho dos estudantes em cada aspecto, facilitando a avaliação do professor. Nos anos em que os estudantes já preenchem a rubrica, ela apoia também a autoavaliação; nas turmas mais novas, em que essa habilidade ainda está em desenvolvimento, o preenchimento fica a cargo do professor — como detalhado mais adiante nesta página.
+          <span className="font-semibold text-slate-800 dark:text-slate-100">Nota:</span> Esta rubrica fornece critérios claros e objetivos para avaliar o desempenho dos estudantes em cada aspecto, facilitando a avaliação do educador. Nos anos em que os estudantes já preenchem a rubrica, ela apoia também a autoavaliação; nas turmas mais novas, em que essa habilidade ainda está em desenvolvimento, o preenchimento fica a cargo do educador — como detalhado mais adiante nesta página.
         </p>
       </div>
 

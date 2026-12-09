@@ -44,7 +44,7 @@ const AvaRelevancia = () => {
           </div>
           
           <p className="text-slate-700 dark:text-slate-200 text-lg leading-relaxed">
-            É fundamental que o professor <strong>apresente a rubrica aos estudantes</strong>, mesmo em turmas de estudantes mais novos, pois esse instrumento contribui significativamente para a <strong>transparência dos objetivos de aprendizagem</strong> e para o desenvolvimento do <strong>autoconhecimento</strong>.
+            É fundamental que o educador <strong>apresente a rubrica aos estudantes</strong>, mesmo em turmas de estudantes mais novos, pois esse instrumento contribui significativamente para a <strong>transparência dos objetivos de aprendizagem</strong> e para o desenvolvimento do <strong>autoconhecimento</strong>.
           </p>
         </div>
 
@@ -73,22 +73,22 @@ const AvaRelevancia = () => {
             <div>
               <h3 className="text-xl font-bold text-blue-800 dark:text-blue-300 mb-3">Transparência e Clareza</h3>
               <p className="text-slate-700 dark:text-slate-200 leading-relaxed">
-                Quando o professor <strong>explicita os critérios de avaliação</strong>, ajuda os estudantes a compreenderem quais <strong>comportamentos, atitudes e conhecimentos</strong> são esperados em determinada atividade, favorecendo a <strong>autonomia e o engajamento</strong>.
+                Quando o educador <strong>explicita os critérios de avaliação</strong>, ajuda os estudantes a compreenderem quais <strong>comportamentos, atitudes e conhecimentos</strong> são esperados em determinada atividade, favorecendo a <strong>autonomia e o engajamento</strong>.
               </p>
             </div>
           </div>
         </div>
 
-        {/* Card 2 - Papel do Professor */}
+        {/* Card 2 - Papel do Educador */}
         <div className="bg-gradient-to-br from-green-50 to-green-100 dark:from-slate-800 dark:to-slate-800 rounded-xl p-6 border-2 border-green-200 dark:border-slate-700 shadow-md hover:shadow-lg transition-all duration-300">
           <div className="flex items-start gap-4">
             <div className="flex-shrink-0 w-12 h-12 rounded-full bg-green-500 flex items-center justify-center shadow-md">
               <FaUserGraduate className="text-white text-xl" />
             </div>
             <div>
-              <h3 className="text-xl font-bold text-green-800 dark:text-green-300 mb-3">Preenchimento pelo Professor</h3>
+              <h3 className="text-xl font-bold text-green-800 dark:text-green-300 mb-3">Preenchimento pelo Educador</h3>
               <p className="text-slate-700 dark:text-slate-200 leading-relaxed">
-                Considerando turmas mais novas em que os alunos ainda estão em processo de desenvolvimento das habilidades de autorregulação, o professor pode preencher a rubrica, interpretando as evidências observadas durante as situações de aprendizagem.
+                Considerando turmas mais novas em que os estudantes ainda estão em processo de desenvolvimento das habilidades de autorregulação, o educador pode preencher a rubrica, interpretando as evidências observadas durante as situações de aprendizagem.
               </p>
             </div>
           </div>
@@ -103,7 +103,7 @@ const AvaRelevancia = () => {
             <div>
               <h3 className="text-xl font-bold text-blue-800 dark:text-blue-300 mb-3">Papel Diagnóstico e Formativo</h3>
               <p className="text-slate-700 dark:text-slate-200 leading-relaxed">
-                A rubrica assume um <strong>papel diagnóstico e formativo</strong>, permitindo ao professor identificar <strong>avanços, dificuldades e potencialidades</strong>, além de planejar <strong>intervenções pedagógicas</strong> mais adequadas.
+                A rubrica assume um <strong>papel diagnóstico e formativo</strong>, permitindo ao educador identificar <strong>avanços, dificuldades e potencialidades</strong>, além de planejar <strong>intervenções pedagógicas</strong> mais adequadas.
               </p>
             </div>
           </div>
@@ -137,7 +137,7 @@ const AvaRelevancia = () => {
           <div>
             <h3 className="text-2xl font-bold mb-3">Em Resumo</h3>
             <p className="text-white/95 leading-relaxed text-lg">
-              A rubrica é uma ferramenta poderosa que, quando bem utilizada, promove <strong>clareza, autonomia e desenvolvimento integral</strong> dos estudantes, mesmo quando o preenchimento é realizado pelo professor. O mais importante é garantir que os critérios sejam <strong>compartilhados, compreendidos e utilizados</strong> como bússola para o crescimento contínuo.
+              A rubrica é uma ferramenta poderosa que, quando bem utilizada, promove <strong>clareza, autonomia e desenvolvimento integral</strong> dos estudantes, mesmo quando o preenchimento é realizado pelo educador. O mais importante é garantir que os critérios sejam <strong>compartilhados, compreendidos e utilizados</strong> como bússola para o crescimento contínuo.
             </p>
           </div>
         </div>

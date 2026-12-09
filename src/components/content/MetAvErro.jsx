@@ -38,13 +38,13 @@ const MetAvErro = () => {
           </div>
           
           <p className="text-slate-700 dark:text-slate-200 text-lg leading-relaxed">
-            No <strong>processo de avaliação da aprendizagem</strong>, o erro deixa de ser sinal de fracasso e passa a ser <strong>parte essencial do aprendizado</strong>. Ele mostra como o estudante <strong>articula o que já sabe com o que está aprendendo</strong>, revelando caminhos, dúvidas e formas de pensar que ajudam o professor a entender o processo.
+            No <strong>processo de avaliação da aprendizagem</strong>, o erro deixa de ser sinal de fracasso e passa a ser <strong>parte essencial do aprendizado</strong>. Ele mostra como o estudante <strong>articula o que já sabe com o que está aprendendo</strong>, revelando caminhos, dúvidas e formas de pensar que ajudam o educador a entender o processo.
           </p>
           
           
           
           <p className="text-slate-700 dark:text-slate-200 text-lg leading-relaxed">
-            Com essa leitura, o professor <strong>usa o erro como pista para ajustar a mediação</strong>, oferece <strong>devolutivas mais direcionadas e construtivas</strong>. Assim, o erro se torna <strong>oportunidade de revisão e reconstrução do conhecimento</strong>, especialmente na <strong>educação financeira</strong>, em que aprender também significa <strong>experimentar, testar hipóteses e refletir sobre as próprias escolhas</strong>.
+            Com essa leitura, o educador <strong>usa o erro como pista para ajustar a mediação</strong>, oferece <strong>devolutivas mais direcionadas e construtivas</strong>. Assim, o erro se torna <strong>oportunidade de revisão e reconstrução do conhecimento</strong>, especialmente na <strong>educação financeira</strong>, em que aprender também significa <strong>experimentar, testar hipóteses e refletir sobre as próprias escolhas</strong>.
           </p>
           
         </div>

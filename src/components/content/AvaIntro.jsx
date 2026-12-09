@@ -53,7 +53,7 @@ const AvaIntro = () => {
           </div>
           
           <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed">
-            O Diário de Bordo é fundamental para o acompanhamento e a avaliação, pois permite ao professor:
+            O Diário de Bordo é fundamental para o acompanhamento e a avaliação, pois permite ao educador:
           </p>
           
           <div className="space-y-4">
@@ -130,7 +130,7 @@ const AvaIntro = () => {
           </div>
           
           <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed">
-            As rubricas de avaliação ajudam a trazer clareza e objetividade ao processo avaliativo, tanto para o professor quanto para o estudante. Elas são especialmente úteis na Aprendizagem Baseada em Projetos (ABP), pois permitem definir de forma mais concreta os critérios de observação e análise do trabalho realizado. Também chamadas de rubricas avaliativas, consistem na definição de critérios ou atributos que orientam a avaliação das tarefas e o acompanhamento do desempenho dos estudantes.
+            As rubricas de avaliação ajudam a trazer clareza e objetividade ao processo avaliativo, tanto para o educador quanto para o estudante. Elas são especialmente úteis na Aprendizagem Baseada em Projetos (ABP), pois permitem definir de forma mais concreta os critérios de observação e análise do trabalho realizado. Também chamadas de rubricas avaliativas, consistem na definição de critérios ou atributos que orientam a avaliação das tarefas e o acompanhamento do desempenho dos estudantes.
           </p>
           
           

@@ -38,12 +38,12 @@ const AvaBeneficios = () => {
         </div>
       </div>
 
-      {/* Seção 1: Para o Professor */}
+      {/* Seção 1: Para o Educador */}
       <div className="space-y-6">
         <div className="flex items-center gap-3">
           
           <h2 className="text-2xl font-bold text-slate-700 dark:text-slate-200 ml-6">
-            Para o Professor
+            Para o Educador
           </h2>
         </div>
         

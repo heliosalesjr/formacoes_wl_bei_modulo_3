@@ -11,7 +11,7 @@ const aspectos = [
   {
     id: 'planejamento-professor',
     numero: '01',
-    titulo: 'Planejamento do Professor',
+    titulo: 'Planejamento do Educador',
     resumo: 'Verificar se os objetivos conceituais, procedimentais e atitudinais elencados estão sendo alcançados, por meio das verificações e dos métodos avaliativos.',
     icone: FaBullseye,
     imagem: '/Moni1.jpg',
@@ -20,14 +20,14 @@ const aspectos = [
     rotulo: 'text-blue-600 dark:text-blue-400',
     paragrafos: [
       'Este aspecto foca em verificar se os objetivos propostos no Planejamento, sejam eles conceituais, procedimentais ou atitudinais – estão sendo alcançados.',
-      'O monitoramento aqui é a checagem em tempo real: as atividades propostas estão levando os alunos a compreender os conceitos de educação financeira? Eles estão desenvolvendo as habilidades procedimentais (como calcular, planejar um orçamento)? E as atitudes (responsabilidade, colaboração, tomada de decisão) estão sendo cultivadas?',
+      'O monitoramento aqui é a checagem em tempo real: as atividades propostas estão levando os estudantes a compreender os conceitos de educação financeira? Eles estão desenvolvendo as habilidades procedimentais (como calcular, planejar um orçamento)? E as atitudes (responsabilidade, colaboração, tomada de decisão) estão sendo cultivadas?',
     ],
   },
   {
     id: 'projeto-estudantes',
     numero: '02',
     titulo: 'Projeto dos Estudantes',
-    resumo: 'Observar se os alunos estão cumprindo as tarefas propostas e se essas tarefas conversam com a ideia de projeto sugerida.',
+    resumo: 'Observar se os estudantes estão cumprindo as tarefas propostas e se essas tarefas conversam com a ideia de projeto sugerida.',
     icone: FaUsers,
     imagem: '/Moni2.jpg',
     overlay: 'from-green-950/90 via-green-900/80 to-green-700/70',
