@@ -34,7 +34,7 @@ const MoniFerramentas = () => {
           <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 w-full h-full min-h-64">
             <Image
               src="/Moni3.png"
-              alt="Ferramentas para o Monitoramento"
+              alt="Ícone do Padlet"
               fill
               sizes="(max-width: 768px) 100vw, 33vw"
               className="rounded-xl object-cover hover:scale-105 transition-transform duration-300"

@@ -53,7 +53,7 @@ const AvaRelevancia = () => {
           <div className="relative w-full h-64 md:h-80 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
             <Image
               src="/kidz.webp"
-              alt="Rubrica Avaliativa"
+              alt="Crianças sentadas em sala de aula com as mãos levantadas, diante de uma educadora junto à lousa"
               fill
               className="object-cover hover:scale-105 transition-transform duration-300"
             />

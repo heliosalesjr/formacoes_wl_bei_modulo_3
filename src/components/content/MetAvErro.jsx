@@ -54,7 +54,7 @@ const MetAvErro = () => {
           <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 w-full h-full min-h-96">
             <Image
               src="/erro.jpg"
-              alt="A importância do erro no processo de aprendizagem"
+              alt="Mão escrevendo em um caderno espiral cercado de folhas de papel amassadas e rasgadas"
               fill
               className="rounded-xl object-cover hover:scale-105 transition-transform duration-300"
             />

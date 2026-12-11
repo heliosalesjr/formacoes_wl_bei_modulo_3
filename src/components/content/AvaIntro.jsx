@@ -100,7 +100,7 @@ const AvaIntro = () => {
           <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 w-full h-full min-h-64">
             <Image
               src="/db.jpg"
-              alt="Diário de Bordo como ferramenta central"
+              alt="Caderno pautado aberto em páginas em branco, com três canetas — turquesa, azul e preta — apoiadas sobre ele"
               fill
               className="rounded-xl object-cover hover:scale-105 transition-transform duration-300"
             />
@@ -114,7 +114,7 @@ const AvaIntro = () => {
           <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 w-full h-full min-h-64">
             <Image
               src="/donedone.jpg"
-              alt="Rubricas de Avaliação"
+              alt="Cinco círculos desenhados à mão em uma folha, todos marcados com um visto verde, ao lado de uma caneta hidrográfica"
               fill
               className="rounded-xl object-cover hover:scale-105 transition-transform duration-300"
             />

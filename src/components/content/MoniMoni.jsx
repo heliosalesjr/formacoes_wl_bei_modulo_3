@@ -52,7 +52,7 @@ const MoniMoni = () => {
             >
               <Image
                 src="/learning.jpg"
-                alt="Aprendizagem baseada em projetos"
+                alt="Vista do alto de crianças uniformizadas de mãos dadas formando uma grande roda no gramado do pátio da escola, acompanhadas por duas educadoras"
                 fill
                 className="object-cover object-center"
                 priority
