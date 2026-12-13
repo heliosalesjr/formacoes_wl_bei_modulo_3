@@ -1,30 +1,12 @@
 "use client";
-import { useEffect, useRef } from 'react';
-import { useSidebar } from '@/contexts/SidebarContext';
 import React from 'react';
 import Image from 'next/image';
 import { FaClipboardCheck, FaUserGraduate, FaLightbulb, FaChartLine } from 'react-icons/fa';
+import { useMarkViewedOnVisible } from '@/hooks/useMarkViewedOnVisible';
 
 const AvaRelevancia = () => {
-  const ref = useRef();
-  const { markAsViewed } = useSidebar();
+  const ref = useMarkViewedOnVisible('relevancia-rubrica');
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          markAsViewed('relevancia-rubrica');
-        }
-      },
-      { threshold: 0.5 }
-    );
-
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
-
-    return () => observer.disconnect();
-  }, [markAsViewed]);
 
   return (
     <div

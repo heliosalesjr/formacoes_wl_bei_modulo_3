@@ -1,29 +1,11 @@
 "use client";
-import { useEffect, useRef } from 'react';
-import { useSidebar } from '@/contexts/SidebarContext';
 import React from 'react'
 import { FaInfinity, FaLayerGroup, FaCogs, FaSearch } from 'react-icons/fa';
+import { useMarkViewedOnVisible } from '@/hooks/useMarkViewedOnVisible';
 
 const MetAvaIntro = () => {
-  const ref = useRef();
-  const { markAsViewed } = useSidebar();
+  const ref = useMarkViewedOnVisible('ma-intro');
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          markAsViewed('ma-intro');
-        }
-      },
-      { threshold: 0.5 }
-    );
-
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
-
-    return () => observer.disconnect();
-  }, [markAsViewed]);
 
   return (
     <div ref={ref} id="ma-intro" className="scroll-mt-20 rounded-xl bg-gradient-to-br from-white to-slate-50 dark:from-slate-900 dark:to-slate-800 p-8 shadow-2xl border border-slate-100 dark:border-slate-700 space-y-12">
@@ -32,9 +14,9 @@ const MetAvaIntro = () => {
       <div className="text-center space-y-6">
         <div className="flex items-center justify-center gap-3">
           
-          <h1 className="text-4xl font-bold bg-gradient-to-r from-blue-700 to-green-700 bg-clip-text text-transparent dark:bg-none dark:text-white">
+          <h2 className="text-4xl font-bold bg-gradient-to-r from-blue-700 to-green-700 bg-clip-text text-transparent dark:bg-none dark:text-white">
             Avaliação na Aprendizagem Baseada em Projetos
-          </h1>
+          </h2>
           
         </div>
         

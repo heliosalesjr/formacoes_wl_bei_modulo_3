@@ -1,29 +1,11 @@
 "use client";
-import { useEffect, useRef } from 'react';
-import { useSidebar } from '@/contexts/SidebarContext';
 import React from 'react'
 import Image from 'next/image'
+import { useMarkViewedOnVisible } from '@/hooks/useMarkViewedOnVisible';
 
 const MetAvErro = () => {
-  const ref = useRef();
-  const { markAsViewed } = useSidebar();
+  const ref = useMarkViewedOnVisible('importancia-erro');
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          markAsViewed('importancia-erro');
-        }
-      },
-      { threshold: 0.5 }
-    );
-
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
-
-    return () => observer.disconnect();
-  }, [markAsViewed]);
 
   return (
     <div ref={ref} id="importancia-erro" className="scroll-mt-20 rounded-xl bg-gradient-to-br from-white to-slate-50 dark:from-slate-900 dark:to-slate-800 p-8 shadow-2xl border border-slate-100 dark:border-slate-700 space-y-8">

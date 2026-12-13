@@ -1,11 +1,10 @@
 "use client";
-import { useEffect, useRef } from 'react';
-import { useSidebar } from '@/contexts/SidebarContext';
 import React from 'react'
 import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { FaFile, FaUsers, FaBullseye } from 'react-icons/fa';
 import { titleFont } from '@/lib/fonts';
+import { useMarkViewedOnVisible } from '@/hooks/useMarkViewedOnVisible';
 
 const aspectos = [
   {
@@ -57,25 +56,8 @@ const aspectos = [
 ];
 
 const MoniAspectos = () => {
-  const ref = useRef();
-  const { markAsViewed } = useSidebar();
+  const ref = useMarkViewedOnVisible('aspectos', 0.2);
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          markAsViewed('aspectos');
-        }
-      },
-      { threshold: 0.2 }
-    );
-
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
-
-    return () => observer.disconnect();
-  }, [markAsViewed]);
 
   return (
     <div ref={ref} id="aspectos" className="scroll-mt-20 rounded-xl bg-gradient-to-br from-white to-slate-50 dark:from-slate-900 dark:to-slate-800 p-8 shadow-2xl border border-slate-100 dark:border-slate-700 space-y-12">
@@ -84,9 +66,9 @@ const MoniAspectos = () => {
       <div className="text-center space-y-6">
         <div className="flex items-center justify-center gap-3">
 
-          <h1 className={`${titleFont.className} text-4xl font-bold bg-gradient-to-r from-blue-700 to-green-700 bg-clip-text text-transparent dark:bg-none dark:text-white`}>
+          <h2 className={`${titleFont.className} text-4xl font-bold bg-gradient-to-r from-blue-700 to-green-700 bg-clip-text text-transparent dark:bg-none dark:text-white`}>
             O Monitoramento
-          </h1>
+          </h2>
 
         </div>
 
@@ -142,9 +124,9 @@ const MoniAspectos = () => {
                     </div>
 
                     <div className="space-y-3">
-                      <h2 className={`${titleFont.className} text-2xl font-bold text-white`}>
+                      <h3 className={`${titleFont.className} text-2xl font-bold text-white`}>
                         {aspecto.titulo}
-                      </h2>
+                      </h3>
                       <div className="h-1 w-12 rounded-full bg-white/70 transition-all duration-500 group-hover:w-24" />
                       <p className="text-sm leading-relaxed text-white/90">
                         {aspecto.resumo}

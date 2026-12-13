@@ -1,23 +1,11 @@
 "use client";
-import { useEffect, useRef } from 'react';
-import { useSidebar } from '@/contexts/SidebarContext';
 import Image from 'next/image';
 import { titleFont } from '@/lib/fonts';
+import { useMarkViewedOnVisible } from '@/hooks/useMarkViewedOnVisible';
 
 const PageApresentacao2 = () => {
-  const ref = useRef();
-  const { markAsViewed } = useSidebar();
+  const ref = useMarkViewedOnVisible('ao-final');
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) markAsViewed('ao-final');
-      },
-      { threshold: 0.5 }
-    );
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, [markAsViewed]);
 
   return (
     <div ref={ref} id="ao-final" className="scroll-mt-20 p-8 bg-white dark:bg-slate-900 rounded-2xl shadow-2xl mx-auto max-w-5xl">

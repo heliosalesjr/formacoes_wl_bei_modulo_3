@@ -1,29 +1,11 @@
 "use client";
-import { useEffect, useRef } from 'react';
-import { useSidebar } from '@/contexts/SidebarContext';
 import React from 'react'
 import Image from 'next/image'
+import { useMarkViewedOnVisible } from '@/hooks/useMarkViewedOnVisible';
 
 const AvaIntro = () => {
-  const ref = useRef();
-  const { markAsViewed } = useSidebar();
+  const ref = useMarkViewedOnVisible('avaliacao-intro');
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          markAsViewed('avaliacao-intro');
-        }
-      },
-      { threshold: 0.5 }
-    );
-
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
-
-    return () => observer.disconnect();
-  }, [markAsViewed]);
 
   return (
     <div ref={ref} id="avaliacao-intro" className="scroll-mt-20 rounded-xl bg-gradient-to-br from-white to-slate-50 dark:from-slate-900 dark:to-slate-800 p-8 shadow-2xl border border-slate-100 dark:border-slate-700 space-y-12">
@@ -32,9 +14,9 @@ const AvaIntro = () => {
       <div className="text-center space-y-4">
         <div className="flex items-center justify-center gap-3">
           
-          <h1 className="text-4xl font-bold bg-gradient-to-r from-green-700 to-blue-700 bg-clip-text text-transparent dark:bg-none dark:text-white">
+          <h2 className="text-4xl font-bold bg-gradient-to-r from-green-700 to-blue-700 bg-clip-text text-transparent dark:bg-none dark:text-white">
             Retomando registros e monitoramento para avaliar
-          </h1>
+          </h2>
           
         </div>
         <p className="text-slate-600 dark:text-slate-300 text-lg max-w-4xl mx-auto leading-relaxed">
@@ -47,9 +29,9 @@ const AvaIntro = () => {
         <div className="md:col-span-2 space-y-6 flex flex-col justify-center order-1">
           <div className="flex items-center gap-3">
             <div className="w-1 h-8 bg-gradient-to-b from-green-500 to-blue-500 rounded-full"></div>
-            <h2 className="text-2xl font-bold text-slate-800 dark:text-white">
+            <h3 className="text-2xl font-bold text-slate-800 dark:text-white">
               O Diário de Bordo como ferramenta central
-            </h2>
+            </h3>
           </div>
           
           <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed">
@@ -124,9 +106,9 @@ const AvaIntro = () => {
         <div className="md:col-span-2 space-y-6 flex flex-col justify-center order-1 md:order-2">
           <div className="flex items-center gap-3">
             <div className="w-1 h-8 bg-gradient-to-b from-blue-500 to-green-500 rounded-full"></div>
-            <h2 className="text-2xl font-bold text-slate-800 dark:text-white">
+            <h3 className="text-2xl font-bold text-slate-800 dark:text-white">
               Rubricas de Avaliação: transparência e participação no processo avaliativo
-            </h2>
+            </h3>
           </div>
           
           <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed">

@@ -1,28 +1,10 @@
 "use client";
-import { useEffect, useRef } from 'react';
-import { useSidebar } from '@/contexts/SidebarContext';
 import React from 'react'
+import { useMarkViewedOnVisible } from '@/hooks/useMarkViewedOnVisible';
 
 const AvaBeneficios = () => {
-  const ref = useRef();
-  const { markAsViewed } = useSidebar();
+  const ref = useMarkViewedOnVisible('avaliacao-beneficios');
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          markAsViewed('avaliacao-beneficios');
-        }
-      },
-      { threshold: 0.5 }
-    );
-
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
-
-    return () => observer.disconnect();
-  }, [markAsViewed]);
 
   return (
     <div ref={ref} id="avaliacao-beneficios" className="scroll-mt-20 rounded-xl bg-gradient-to-br from-white to-slate-50 dark:from-slate-900 dark:to-slate-800 p-8 shadow-2xl border border-slate-100 dark:border-slate-700 space-y-12">
@@ -31,9 +13,9 @@ const AvaBeneficios = () => {
       <div className="text-center space-y-4">
         <div className="flex items-center justify-center gap-3">
           
-          <h1 className="text-4xl font-bold bg-gradient-to-r from-blue-700 to-green-700 bg-clip-text text-transparent dark:bg-none dark:text-white">
+          <h2 className="text-4xl font-bold bg-gradient-to-r from-blue-700 to-green-700 bg-clip-text text-transparent dark:bg-none dark:text-white">
             Benefícios da Utilização de Rubricas
-          </h1>
+          </h2>
           
         </div>
       </div>
@@ -42,9 +24,9 @@ const AvaBeneficios = () => {
       <div className="space-y-6">
         <div className="flex items-center gap-3">
           
-          <h2 className="text-2xl font-bold text-slate-700 dark:text-slate-200 ml-6">
+          <h3 className="text-2xl font-bold text-slate-700 dark:text-slate-200 ml-6">
             Para o Educador
-          </h2>
+          </h3>
         </div>
         
         <div className="space-y-4">
@@ -81,9 +63,9 @@ const AvaBeneficios = () => {
       <div className="space-y-6">
         <div className="flex items-center gap-3">
           
-          <h2 className="text-2xl font-bold text-slate-700 dark:text-slate-200 ml-6">
+          <h3 className="text-2xl font-bold text-slate-700 dark:text-slate-200 ml-6">
             Para o Estudante
-          </h2>
+          </h3>
         </div>
         
         <div className="space-y-4">

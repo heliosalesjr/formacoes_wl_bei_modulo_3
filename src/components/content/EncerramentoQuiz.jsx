@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import confetti from "canvas-confetti";
 import {
   AlertDialog,
@@ -9,7 +9,8 @@ import {
   AlertDialogTitle,
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
-import { useSidebar } from "@/contexts/SidebarContext";
+import { useMarkViewedOnVisible } from '@/hooks/useMarkViewedOnVisible';
+import { useQuizProgress } from '@/contexts/QuizProgressContext';
 
 const perguntas = [
   {
@@ -185,8 +186,8 @@ const perguntas = [
 ];
 
 export default function EncerramentoQuiz() {
-  const ref = useRef(null);
-  const { markAsViewed } = useSidebar();
+  const ref = useMarkViewedOnVisible('encerramento-quiz');
+  const { registrarProgresso } = useQuizProgress();
 
   const [respostas, setRespostas] = useState({});
   const [feedback, setFeedback] = useState({
@@ -196,19 +197,6 @@ export default function EncerramentoQuiz() {
     correta: false,
   });
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          markAsViewed("encerramento-quiz");
-        }
-      },
-      { threshold: 0.5 }
-    );
-
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, [markAsViewed]);
 
   const handleResposta = (perguntaIndex, opcaoIndex) => {
     const pergunta = perguntas[perguntaIndex];
@@ -243,9 +231,13 @@ export default function EncerramentoQuiz() {
     setFeedback({ open: false, perguntaId: null, mensagem: "", correta: false });
   };
 
-  const perguntasCorretas = Object.values(respostas).filter(
-    (resposta, index) => resposta === perguntas[index]?.correta
+  const perguntasCorretas = perguntas.filter(
+    (pergunta) => respostas[pergunta.id] === pergunta.correta
   ).length;
+
+  useEffect(() => {
+    registrarProgresso("modulo3-quiz", perguntasCorretas, perguntas.length);
+  }, [perguntasCorretas, registrarProgresso]);
 
   return (
     <div

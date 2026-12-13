@@ -1,7 +1,8 @@
 'use client'
-import React, { useState, useEffect, useRef } from 'react'
-import { useSidebar } from '@/contexts/SidebarContext';
+import React, { useState, useEffect } from 'react'
 import confetti from 'canvas-confetti'
+import { useMarkViewedOnVisible } from '@/hooks/useMarkViewedOnVisible';
+import { useQuizProgress } from '@/contexts/QuizProgressContext';
 
 const checklistItems = [
   'Aprendi a monitorar o desenvolvimento dos estudantes usando o Diário de Bordo e o Padlet.',
@@ -11,38 +12,26 @@ const checklistItems = [
 
 const EncerramentoNesseModuloEu = () => {
 
-  const ref = useRef();
-  const { markAsViewed } = useSidebar();
+  const ref = useMarkViewedOnVisible('what');
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          markAsViewed('what');
-        }
-      },
-      { threshold: 0.5 }
-    );
-
-    if (ref.current) {
-      observer.observe(ref.current);
-    }
-
-    return () => observer.disconnect();
-  }, [markAsViewed]);
 
   const [checkedItems, setCheckedItems] = useState(Array(checklistItems.length).fill(false))
   const allChecked = checkedItems.every(Boolean)
 
+  const { obterProgresso, quizConcluido } = useQuizProgress()
+  const { acertos, total } = obterProgresso('modulo3-quiz')
+  const quizOk = quizConcluido('modulo3-quiz')
+  const concluido = allChecked && quizOk
+
   useEffect(() => {
-    if (allChecked) {
+    if (concluido) {
       confetti({
         particleCount: 200,
         spread: 100,
         origin: { y: 0.6 },
       })
     }
-  }, [allChecked])
+  }, [concluido])
 
   const toggleCheckbox = (index) => {
     const updated = [...checkedItems]
@@ -83,9 +72,25 @@ const EncerramentoNesseModuloEu = () => {
         ))}
       </ul>
 
-      {allChecked && (
-        <div className="text-green-600 font-semibold text-center text-lg mt-6">
+      {concluido && (
+        <div className="text-green-600 dark:text-green-400 font-semibold text-center text-lg mt-6">
           🎉 Parabéns! Você completou este módulo!
+        </div>
+      )}
+
+      {allChecked && !quizOk && (
+        <div aria-live="polite" className="text-center mt-6 space-y-1">
+          <p className="text-slate-700 dark:text-slate-200 font-semibold">
+            <a href="#encerramento-quiz" className="underline underline-offset-4 hover:text-blue-600 dark:hover:text-blue-400">
+              Responda ao Quiz do Módulo 3
+            </a>{' '}
+            para concluir.
+          </p>
+          {total > 0 && (
+            <p className="text-slate-500 dark:text-slate-400 text-base">
+              ({acertos} de {total} perguntas corretas)
+            </p>
+          )}
         </div>
       )}
     </div>
