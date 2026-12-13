@@ -1,7 +1,7 @@
 import "./globals.css";
 import ClientShell from '@/components/ClientShell';
 
-const SITE_URL = 'https://educacaofinanceiram3.beieducacaopedagogico.com';
+const SITE_URL = 'https://www.educacaofinanceiram3.beieducacaopedagogico.com';
 const TITULO = 'BEĨ Educação — Formação Aprendendo a Lidar com Dinheiro, Módulo 3';
 const DESCRICAO = 'Monitoramento e avaliação na Aprendizagem Baseada em Projetos: registros do percurso, tipos de avaliação e rubricas para acompanhar os estudantes na educação financeira.';
 
